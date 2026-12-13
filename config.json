@@ -14,9 +14,9 @@
   "language": "en",
   "notesLanguage": "change language using ISO 639-1 code",
 
-  "nickNameBot": "[ , ]𝐒𝐈𝐘𝐀𝐌-𝐂𝐇𝐀𝐓-𝐁𝐎𝐓",
+  "nickNameBot": "AYRA",
 
-  "prefix": ",",
+  "prefix": "-",
 
   "adminOnly": {
     "enable": false,
@@ -24,7 +24,7 @@
   },
 
   "adminBot": [
-    "61581122684103",
+    "61587358034655",
     "61596102516084",
     "61596471506130"
     ],
